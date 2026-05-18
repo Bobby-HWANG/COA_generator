@@ -1,0 +1,17 @@
+{
+  "name": "coa-generator",
+  "version": "1.0.0",
+  "description": "COA 성적서 자동 작성 시스템",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "exceljs": "^4.4.0",
+    "open": "^10.1.0"
+  }
+}
