@@ -424,7 +424,7 @@ app.post('/api/open-folder', (req, res) => {
 });
 
 // ── 서버 시작 ─────────────────────────────────────────────
-app.listen(PORT, '127.0.0.1', () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log('='.repeat(50));
   console.log('  COA 자동 작성 시스템 시작');
   console.log(`  브라우저 → http://localhost:${PORT}`);
